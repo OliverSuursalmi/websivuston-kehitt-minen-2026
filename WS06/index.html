@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliver Suursalmi</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- WS06 Task 1: Bootstrap Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">My Portfolio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#bootstrap">Bootstrap</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <h1 style="color: darkblue;">Oliver Suursalmi</h1>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <div class="responsive-container">
+                <div class="column">
+                    <p>Hi! My name is Oliver Suursalmi. I am 24 years old and I am from Helsinki. I study Business Information Technology at Laurea University of Applied Sciences. In my free time I love playing and watching football.</p>
+
+                    <div class="content-box">
+                        <h3>About My Studies</h3>
+                        <p>In my studies I am learning how to build websites with HTML and CSS.</p>
+                    </div>
+
+                    <p>My favorite web page: <a href="https://www.youtube.com">Visit YouTube</a></p>
+                </div>
+
+                <div class="column">
+                    <img src="IMG_6695.jpg" alt="Oliver Suursalmi in a black suit and bow tie at a formal dinner" class="responsive-image filter-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+            <ul class="pseudo-list">
+                <li>Football</li>
+                <li>Ice hockey</li>
+                <li>League of Legends</li>
+            </ul>
+        </section>
+
+        <section id="courses">
+            <h2>My Ongoing Courses</h2>
+            <table>
+                <tr>
+                    <th>Course</th>
+                    <th>Course code</th>
+                </tr>
+                <tr>
+                    <td>Professional Communication in English</td>
+                    <td>HL00BY89-3069</td>
+                </tr>
+                <tr>
+                    <td>Websivuston kehittäminen</td>
+                    <td>ND00CC04-3004</td>
+                </tr>
+                <tr>
+                    <td>Osaamisidentiteettiä rakentamassa</td>
+                    <td>YY00CC55-3080</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="bootstrap">
+            <h2>Bootstrap</h2>
+
+            <!-- WS06 Task 2: Bootstrap Grid Layout -->
+            <h3>Bootstrap Grid</h3>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 col-12">
+                        <div class="p-3 mb-2 bg-white border">Column 1: HTML</div>
+                    </div>
+                    <div class="col-md-4 col-12">
+                        <div class="p-3 mb-2 bg-white border">Column 2: CSS</div>
+                    </div>
+                    <div class="col-md-4 col-12">
+                        <div class="p-3 mb-2 bg-white border">Column 3: Bootstrap</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WS06 Task 3: Bootstrap Buttons -->
+            <h3>Bootstrap Buttons</h3>
+            <button class="btn btn-primary">Primary</button>
+            <button class="btn btn-secondary">Secondary</button>
+            <button class="btn btn-success">Success</button>
+            <button class="btn btn-danger">Danger</button>
+            <button class="btn btn-warning">Warning</button>
+            <button class="btn btn-info">Info</button>
+            <button class="btn btn-outline-primary">Outline</button>
+
+            <!-- WS06 Task 4: Bootstrap Card -->
+            <h3>Bootstrap Card</h3>
+            <div class="card" style="width: 18rem;">
+                <img src="IMG_6695.jpg" class="card-img-top" alt="Oliver Suursalmi at a formal dinner">
+                <div class="card-body">
+                    <h4 class="card-title">Oliver Suursalmi</h4>
+                    <p class="card-text">Business Information Technology student at Laurea University of Applied Sciences.</p>
+                    <a href="#about" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
+
+            <!-- WS06 Task 5: Bootstrap Alerts -->
+            <h3>Bootstrap Alerts</h3>
+            <div class="alert alert-warning" role="alert">
+                This is a warning alert—check it out!
+            </div>
+            <div class="alert alert-success" role="alert">
+                This is a success alert—everything worked!
+            </div>
+            <div class="alert alert-danger" role="alert">
+                This is a danger alert—something went wrong!
+            </div>
+            <div class="alert alert-info" role="alert">
+                This is an info alert—here is some information.
+            </div>
+        </section>
+
+        <section id="layouts">
+            <h2>Page Layouts</h2>
+
+            <h3>Grid Layout</h3>
+            <div class="grid-container">
+                <div class="grid-item">1</div>
+                <div class="grid-item">2</div>
+                <div class="grid-item">3</div>
+                <div class="grid-item">4</div>
+                <div class="grid-item">5</div>
+                <div class="grid-item">6</div>
+            </div>
+
+            <h3>Flexbox Layout</h3>
+            <div class="flex-container">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+            </div>
+
+            <h3>Media Queries</h3>
+            <div class="responsive-box">Resize the window to see the effect</div>
+        </section>
+
+        <section id="responsive">
+            <h2>Responsive Design</h2>
+            <div class="media-query-box">Resize the window to see the effect</div>
+        </section>
+
+        <section id="effects">
+            <h2>CSS Effects</h2>
+
+            <h3>Transition Button</h3>
+            <button class="transition-button">Hover me</button>
+
+            <h3>Animation</h3>
+            <div class="animation-box"></div>
+
+            <h3>My Motto</h3>
+            <blockquote class="quote">
+                Practice makes perfect.
+            </blockquote>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 Oliver Suursalmi</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
