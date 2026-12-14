@@ -1,0 +1,1330 @@
+/* ==========================================================
+   Avuksi - verkkosivuston tyylit
+   Värit (Suomen lakikirjan värit):
+   tummanvihreä #1A3D2E, vihreä #1F4A37, kulta #B08A34,
+   tumma kulta (teksti) #80621C, vaalea tausta #F2F3EE
+   ========================================================== */
+
+/* ---------- Perusasetukset ---------- */
+body {
+    font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: #15231C;
+    background-color: #F2F3EE;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #15231C;
+}
+
+a {
+    color: #1F4A37;
+}
+
+a:hover {
+    color: #80621C;
+}
+
+/* Kuvat eivät koskaan ole leveämpiä kuin niiden laatikko */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.section {
+    padding: 72px 0;
+}
+
+.section-white {
+    background-color: #FFF;
+}
+
+.text-muted-green {
+    color: #59665E;
+}
+
+/* Osion otsikko ja kultainen viiva sen alla (pseudo-elementti) */
+.section-title {
+    margin-bottom: 12px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    margin-top: 12px;
+    background-color: #B08A34;
+}
+
+.text-center .section-title::after {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.section-lead {
+    max-width: 640px;
+    margin-bottom: 40px;
+    color: #59665E;
+}
+
+.text-center .section-lead {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.eyebrow {
+    margin-bottom: 6px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #80621C;
+}
+
+/* ---------- Navigaatio ---------- */
+.site-nav {
+    background-color: #1A3D2E;
+    border-bottom: 3px solid #B08A34;
+}
+
+.site-nav .navbar-brand {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #B08A34;
+}
+
+.site-nav .navbar-brand:hover {
+    color: #D1AE5F;
+}
+
+.beta-badge {
+    margin-left: 6px;
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    vertical-align: middle;
+    color: #F2EEE2;
+    opacity: 0.8;
+}
+
+.site-nav .nav-link {
+    position: relative;
+    color: #F2EEE2;
+    transition: color 0.3s ease;
+}
+
+/* Animoitu kultainen viiva linkin alla */
+.site-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    right: 8px;
+    bottom: 4px;
+    left: 8px;
+    height: 2px;
+    background-color: #B08A34;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active {
+    color: #D1AE5F;
+}
+
+.site-nav .nav-link:hover::after,
+.site-nav .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+/* ---------- Painikkeet ---------- */
+.btn-gold {
+    border: 2px solid #B08A34;
+    font-weight: 700;
+    color: #1A1608;
+    background-color: #B08A34;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+    border-color: #D1AE5F;
+    color: #1A1608;
+    background-color: #D1AE5F;
+    transform: translateY(-2px);
+}
+
+.btn-green {
+    border: 2px solid #1F4A37;
+    font-weight: 700;
+    color: #FFF;
+    background-color: #1F4A37;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-green:hover,
+.btn-green:focus {
+    border-color: #1A3D2E;
+    color: #FFF;
+    background-color: #1A3D2E;
+    transform: translateY(-2px);
+}
+
+.btn-outline-cream {
+    border: 2px solid #F2EEE2;
+    font-weight: 600;
+    color: #F2EEE2;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-cream:hover,
+.btn-outline-cream:focus {
+    color: #1A3D2E;
+    background-color: #F2EEE2;
+}
+
+/* ---------- Etusivun hero-osio ---------- */
+.hero {
+    padding: 80px 0 90px;
+    color: #F2EEE2;
+    background: linear-gradient(160deg, #1A3D2E 0%, #1F4A37 70%, #2B5A44 100%);
+}
+
+.hero h1 {
+    font-size: 2.9rem;
+    color: #FFF;
+    animation: fade-in-up 0.9s ease both;
+}
+
+.hero h1 span {
+    color: #D1AE5F;
+}
+
+.hero .lead {
+    max-width: 560px;
+    margin: 20px 0 32px;
+    color: #DCE3DD;
+    animation: fade-in-up 0.9s ease 0.2s both;
+}
+
+.hero-buttons {
+    animation: fade-in-up 0.9s ease 0.4s both;
+}
+
+.hero-note {
+    margin-top: 24px;
+    font-size: 0.9375rem;
+    color: #B9C6BD;
+}
+
+/* Esimerkkiarvio puhelimen näytön tyyliin */
+.demo-phone {
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 18px;
+    border: 1px solid #D6DBD3;
+    border-radius: 14px;
+    color: #15231C;
+    background-color: #F2F3EE;
+    box-shadow: 0 24px 48px rgb(0 0 0 / 35%);
+    animation: float 5s ease-in-out infinite;
+}
+
+.demo-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #80621C;
+    background-color: #F4EDDC;
+}
+
+.demo-phone h2 {
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.demo-deadline {
+    margin-bottom: 12px;
+    padding: 10px 12px;
+    border-left: 4px solid #8C3A1C;
+    border-radius: 4px;
+    background-color: #F7E9E1;
+}
+
+.demo-deadline strong {
+    display: block;
+    font-family: "Source Serif 4", Georgia, serif;
+    color: #8C3A1C;
+}
+
+.demo-deadline p {
+    margin: 0;
+    font-size: 0.875rem;
+}
+
+.demo-verdict {
+    margin-bottom: 12px;
+    padding: 12px 14px;
+    border-top: 3px solid #B08A34;
+    border-radius: 4px;
+    color: #F2EEE2;
+    background-color: #1A3D2E;
+}
+
+.demo-verdict small {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 700;
+    color: #D1AE5F;
+}
+
+.demo-verdict p {
+    margin: 0;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1rem;
+}
+
+.demo-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    padding: 8px 10px;
+    border: 1px solid #D6DBD3;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    background-color: #FFF;
+}
+
+.demo-option.recommended {
+    border-left: 4px solid #B08A34;
+    background-color: #F4EDDC;
+}
+
+.risk {
+    padding: 2px 7px;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.risk-low {
+    color: #2D6234;
+    background-color: #E3EFE1;
+}
+
+.risk-medium {
+    color: #80621C;
+    background-color: #F4EDDC;
+}
+
+.risk-high {
+    color: #9B2C24;
+    background-color: #F6E1DE;
+}
+
+/* ---------- Kortit ---------- */
+.step-card,
+.feature-card {
+    height: 100%;
+    padding: 32px 26px;
+    border: 1px solid #D6DBD3;
+    border-radius: 8px;
+    background-color: #FFF;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.step-card:hover,
+.feature-card:hover {
+    border-color: #B08A34;
+    box-shadow: 0 14px 30px rgb(26 61 46 / 12%);
+    transform: translateY(-6px);
+}
+
+.feature-card h3 {
+    font-weight: 600;
+}
+
+.step-number {
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 16px;
+    border: 2px solid #B08A34;
+    border-radius: 50%;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 40px;
+    text-align: center;
+    color: #80621C;
+    background-color: #F4EDDC;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 14px;
+    fill: none;
+    stroke: #1F4A37;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Oikeusalojen linkit */
+.area-link {
+    display: block;
+    height: 100%;
+    padding: 18px 20px;
+    border: 1px solid #D6DBD3;
+    border-left: 4px solid #1F4A37;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #15231C;
+    background-color: #FFF;
+    transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+
+.area-link:hover {
+    border-left-color: #B08A34;
+    color: #15231C;
+    background-color: #F4EDDC;
+    transform: translateX(4px);
+}
+
+.area-desc {
+    display: block;
+    font-size: 0.9375rem;
+    font-weight: 400;
+    color: #59665E;
+}
+
+/* ---------- Vastuuvapauslauseke ---------- */
+.disclaimer {
+    padding: 18px 22px;
+    border-left: 4px solid #B08A34;
+    border-radius: 4px;
+    font-size: 0.9375rem;
+    color: #3E4A43;
+    background-color: #F4EDDC;
+}
+
+.disclaimer p {
+    margin: 0;
+}
+
+/* ---------- Toimintakehotus ---------- */
+.cta-band {
+    padding: 64px 0;
+    text-align: center;
+    color: #F2EEE2;
+    background-color: #1A3D2E;
+    border-top: 3px solid #B08A34;
+}
+
+.cta-band h2 {
+    color: #FFF;
+}
+
+.cta-band p {
+    max-width: 560px;
+    margin: 12px auto 28px;
+    color: #DCE3DD;
+}
+
+/* ---------- Alatunniste ---------- */
+.site-footer {
+    padding: 48px 0 24px;
+    font-size: 0.9375rem;
+    color: #B9C6BD;
+    background-color: #0F2219;
+}
+
+.footer-brand {
+    margin-bottom: 8px;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #B08A34;
+}
+
+.site-footer h2 {
+    margin-bottom: 12px;
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #F2EEE2;
+}
+
+.footer-links {
+    padding: 0;
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 6px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #B9C6BD;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #D1AE5F;
+}
+
+.footer-bottom {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid #283A30;
+}
+
+/* Takaisin ylös -painike */
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    line-height: 46px;
+    text-align: center;
+    text-decoration: none;
+    color: #1A1608;
+    background-color: #B08A34;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 30%);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+    color: #1A1608;
+    background-color: #D1AE5F;
+    transform: translateY(-4px);
+}
+
+/* ---------- Alasivujen otsikko ---------- */
+.page-header {
+    padding: 64px 0;
+    text-align: center;
+    color: #F2EEE2;
+    background: linear-gradient(160deg, #1A3D2E 0%, #1F4A37 100%);
+}
+
+.page-header .eyebrow {
+    color: #D1AE5F;
+}
+
+.page-header h1 {
+    font-size: 2.6rem;
+    color: #FFF;
+    animation: fade-in-up 0.8s ease both;
+}
+
+.page-header p {
+    max-width: 640px;
+    margin: 16px auto 0;
+    color: #DCE3DD;
+}
+
+/* Vaihekorttien luettelot */
+.step-card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.step-card li {
+    margin-bottom: 4px;
+}
+
+.step-card li::marker {
+    color: #B08A34;
+}
+
+/* ---------- Esimerkkien slideshow ---------- */
+.example-slide {
+    overflow: hidden;
+    border: 1px solid #D6DBD3;
+    border-radius: 10px;
+    background-color: #FFF;
+}
+
+.example-slide img {
+    display: block;
+    width: 100%;
+}
+
+.example-text {
+    padding: 32px 64px 32px 40px;
+}
+
+.example-text h3 {
+    margin-bottom: 12px;
+}
+
+.slide-advice {
+    padding: 14px 16px;
+    border-left: 4px solid #B08A34;
+    border-radius: 4px;
+    font-size: 0.975rem;
+    background-color: #F4EDDC;
+}
+
+.example-carousel .carousel-control-prev,
+.example-carousel .carousel-control-next {
+    width: 48px;
+    opacity: 0.8;
+}
+
+.example-carousel .carousel-control-prev:hover,
+.example-carousel .carousel-control-next:hover {
+    opacity: 1;
+}
+
+.example-carousel .carousel-indicators {
+    position: static;
+    margin: 20px 0 0;
+}
+
+.example-carousel.carousel .carousel-indicators [data-bs-target] {
+    background-color: #1F4A37;
+}
+
+/* ---------- Usein kysytyt kysymykset ---------- */
+.faq .accordion-button {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #15231C;
+}
+
+.faq .accordion-button:not(.collapsed) {
+    color: #1A3D2E;
+    background-color: #F4EDDC;
+    box-shadow: inset 0 -1px 0 #D6DBD3;
+}
+
+.faq .accordion-button:focus {
+    border-color: #B08A34;
+    box-shadow: 0 0 0 0.2rem rgb(176 138 52 / 35%);
+}
+
+/* ---------- Lakiasiat-sivu ---------- */
+.quick-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.quick-link {
+    padding: 8px 16px;
+    border: 1px solid #1F4A37;
+    border-radius: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #1F4A37;
+    background-color: #FFF;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.quick-link:hover,
+.quick-link:focus {
+    color: #FFF;
+    background-color: #1F4A37;
+}
+
+.legend {
+    padding: 16px 20px;
+    border: 1px solid #D6DBD3;
+    border-radius: 6px;
+    background-color: #FFF;
+}
+
+/* Ankkurilinkit eivät jää kiinteän navigaation alle */
+.area-group,
+.area-card {
+    scroll-margin-top: 90px;
+}
+
+.area-card {
+    height: 100%;
+    padding: 28px 26px;
+    border: 1px solid #D6DBD3;
+    border-top: 4px solid #1F4A37;
+    border-radius: 8px;
+    background-color: #FFF;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.area-card:hover {
+    border-top-color: #B08A34;
+    box-shadow: 0 14px 30px rgb(26 61 46 / 12%);
+}
+
+/* Korostus, kun kortti avataan suoralla linkillä (esim. etusivulta) */
+.area-card:target {
+    border-color: #B08A34;
+    box-shadow: 0 0 0 3px rgb(176 138 52 / 35%);
+}
+
+.area-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.45rem;
+}
+
+.area-card h4 {
+    margin: 18px 0 8px;
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #1F4A37;
+}
+
+.area-card ul,
+.area-card ol {
+    margin-bottom: 0;
+    padding-left: 22px;
+}
+
+.area-card li {
+    margin-bottom: 4px;
+}
+
+.action-steps li::marker {
+    font-weight: 700;
+    color: #80621C;
+}
+
+.need-row {
+    margin-bottom: 4px;
+}
+
+.need-badge {
+    display: inline-block;
+    margin-bottom: 4px;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.need-low {
+    color: #2D6234;
+    background-color: #E3EFE1;
+}
+
+.need-mid {
+    color: #80621C;
+    background-color: #F4EDDC;
+}
+
+.need-high {
+    color: #9B2C24;
+    background-color: #F6E1DE;
+}
+
+.need-note {
+    font-size: 0.9375rem;
+    color: #59665E;
+}
+
+.deadline-box {
+    margin-top: 18px;
+    padding: 12px 16px;
+    border-left: 4px solid #8C3A1C;
+    border-radius: 4px;
+    background-color: #F7E9E1;
+}
+
+.deadline-box strong {
+    display: block;
+    margin-bottom: 4px;
+    font-family: "Source Serif 4", Georgia, serif;
+    color: #8C3A1C;
+}
+
+.deadline-box p {
+    margin: 0;
+    font-size: 0.975rem;
+}
+
+.free-help {
+    margin: 18px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid #D6DBD3;
+    font-size: 0.975rem;
+}
+
+/* Lakisanasto */
+.glossary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 24px;
+    margin: 0;
+}
+
+.glossary-item {
+    padding: 16px 18px;
+    border: 1px solid #D6DBD3;
+    border-left: 4px solid #B08A34;
+    border-radius: 6px;
+    background-color: #F2F3EE;
+}
+
+.glossary dt {
+    margin-bottom: 4px;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.glossary dd {
+    margin: 0;
+}
+
+/* ---------- Juristeille-sivu ---------- */
+.check-list {
+    margin-bottom: 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.check-list li {
+    position: relative;
+    margin-bottom: 8px;
+    padding-left: 28px;
+}
+
+.check-list li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 700;
+    color: #B08A34;
+}
+
+.request-card {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 22px;
+    border: 1px solid #D6DBD3;
+    border-left: 4px solid #B08A34;
+    border-radius: 10px;
+    background-color: #F2F3EE;
+    box-shadow: 0 18px 40px rgb(26 61 46 / 15%);
+}
+
+.request-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.request-top .demo-label {
+    margin-bottom: 0;
+}
+
+.request-time {
+    font-size: 0.875rem;
+    color: #59665E;
+}
+
+.request-card h3 {
+    margin-bottom: 14px;
+    font-size: 1.25rem;
+}
+
+.request-meta {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 16px;
+    margin: 0 0 14px;
+    padding: 14px 0;
+    border-top: 1px solid #D6DBD3;
+    border-bottom: 1px solid #D6DBD3;
+}
+
+.request-meta dt {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #59665E;
+}
+
+.request-meta dd {
+    margin: 0;
+    font-weight: 600;
+}
+
+.request-note {
+    font-size: 0.9375rem;
+    color: #59665E;
+}
+
+.register-item {
+    margin-bottom: 14px;
+    padding: 16px 18px;
+    border: 1px solid #D6DBD3;
+    border-left: 4px solid #1F4A37;
+    border-radius: 6px;
+    background-color: #F2F3EE;
+}
+
+.register-item h3 {
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+/* ---------- Lomakkeet ---------- */
+.form-panel {
+    padding: 32px;
+    border: 1px solid #D6DBD3;
+    border-top: 4px solid #B08A34;
+    border-radius: 10px;
+    background-color: #FFF;
+}
+
+.avuksi-form .form-label,
+.avuksi-form legend {
+    font-weight: 600;
+}
+
+.avuksi-form legend {
+    font-size: 1rem;
+}
+
+.avuksi-form .form-control:focus,
+.avuksi-form .form-select:focus,
+.avuksi-form .form-check-input:focus {
+    border-color: #B08A34;
+    box-shadow: 0 0 0 0.2rem rgb(176 138 52 / 30%);
+}
+
+.avuksi-form .form-check-input:checked {
+    border-color: #1F4A37;
+    background-color: #1F4A37;
+}
+
+.check-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px 20px;
+}
+
+.optional {
+    font-weight: 400;
+    color: #59665E;
+}
+
+.form-note {
+    margin: 10px 0 0;
+    font-size: 0.9375rem;
+    color: #59665E;
+}
+
+/* ---------- Kuvaa tilanteesi -sivu ---------- */
+.form-section {
+    margin-bottom: 28px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #D6DBD3;
+}
+
+.form-section > legend {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #1A3D2E;
+}
+
+.form-step {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #1A3D2E;
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-size: 1rem;
+    color: #D1AE5F;
+}
+
+.form-help-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 6px;
+}
+
+.char-counter {
+    flex-shrink: 0;
+    font-size: 0.875rem;
+    color: #59665E;
+}
+
+.form-success {
+    padding: 24px;
+    border-left: 4px solid #2D6234;
+    border-radius: 6px;
+    background-color: #E3EFE1;
+    animation: fade-in-up 0.5s ease both;
+}
+
+.form-success h2,
+.form-success h3 {
+    font-weight: 600;
+    color: #2D6234;
+}
+
+.form-error {
+    margin-top: 16px;
+    padding: 14px 18px;
+    border-left: 4px solid #9B2C24;
+    border-radius: 6px;
+    background-color: #F6E1DE;
+    color: #9B2C24;
+}
+
+.side-panel {
+    position: sticky;
+    top: 100px;
+}
+
+.side-box {
+    margin-bottom: 20px;
+    padding: 24px;
+    border: 1px solid #D6DBD3;
+    border-radius: 10px;
+    background-color: #FFF;
+}
+
+.side-box h2 {
+    font-weight: 600;
+}
+
+.side-steps {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.side-steps li {
+    margin-bottom: 8px;
+}
+
+.side-steps li::marker {
+    font-weight: 700;
+    color: #B08A34;
+}
+
+.side-privacy {
+    border-left: 4px solid #1F4A37;
+}
+
+.side-emergency {
+    border-left: 4px solid #8C3A1C;
+    background-color: #F7E9E1;
+}
+
+.side-emergency h2 {
+    color: #8C3A1C;
+}
+
+/* ---------- Meistä-sivu ---------- */
+.mission-box {
+    padding: 40px 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #1A3D2E, #1F4A37);
+    box-shadow: 0 18px 40px rgb(26 61 46 / 20%);
+}
+
+.mission-text {
+    margin: 0;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.6rem;
+    line-height: 1.4;
+    color: #FFF;
+}
+
+.mission-box .eyebrow {
+    color: #D1AE5F;
+}
+
+.scope-card {
+    height: 100%;
+    padding: 28px;
+    border: 1px solid #D6DBD3;
+    border-radius: 10px;
+    background-color: #FFF;
+}
+
+.scope-yes {
+    border-top: 4px solid #2D6234;
+}
+
+.scope-no {
+    border-top: 4px solid #9B2C24;
+}
+
+.scope-card h3 {
+    margin-bottom: 16px;    font-weight: 600;
+}
+
+.cross-list {
+    padding: 0;
+    list-style: none;
+}
+
+.cross-list li {
+    position: relative;
+    margin-bottom: 8px;
+    padding-left: 28px;
+}
+
+.cross-list li::before {
+    content: "\2715";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 700;
+    color: #9B2C24;
+}
+
+.founder-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 28px;
+    padding: 18px 20px;
+    border: 1px solid #D6DBD3;
+    border-radius: 10px;
+    background-color: #F2F3EE;
+}
+
+.founder-photo {
+    flex-shrink: 0;
+    width: 88px;
+    height: 88px;
+    border: 3px solid #B08A34;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.founder-name {
+    margin: 0;
+    font-weight: 700;
+}
+
+.founder-role {
+    margin: 0;
+    font-size: 0.9375rem;
+    color: #59665E;
+}
+
+.timeline {
+    position: relative;
+    margin: 0;
+    padding: 0 0 0 36px;
+    list-style: none;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 9px;
+    width: 2px;
+    background-color: #D6DBD3;
+}
+
+.timeline li {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.timeline li:last-child {
+    margin-bottom: 0;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: -36px;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #D6DBD3;
+    border-radius: 50%;
+    background-color: #FFF;
+}
+
+.timeline .timeline-done::before {
+    border-color: #2D6234;
+    background-color: #2D6234;
+}
+
+.timeline .timeline-now::before {
+    border-color: #B08A34;
+    background-color: #F4EDDC;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.timeline h3 {
+    margin-bottom: 4px;    font-weight: 600;
+}
+
+.timeline-status {
+    display: inline-block;
+    margin-bottom: 6px;
+    padding: 2px 10px;
+    border-radius: 20px;
+    background-color: #E9ECE6;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #59665E;
+}
+
+.timeline-done .timeline-status {
+    background-color: #E3EFE1;
+    color: #2D6234;
+}
+
+.timeline-now .timeline-status {
+    background-color: #F4EDDC;
+    color: #80621C;
+}
+
+/* ---------- Animaatiot ---------- */
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgb(176 138 52 / 50%);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px rgb(176 138 52 / 0%);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* ---------- Responsiivisuus ---------- */
+@media (width <= 991.98px) {
+    .hero {
+        padding: 56px 0 64px;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .demo-phone {
+        margin-top: 48px;
+    }
+}
+
+@media (width <= 991.98px) {
+    .check-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .side-panel {
+        position: static;
+    }
+}
+
+@media (width <= 767.98px) {
+    .check-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-panel {
+        padding: 22px;
+    }
+
+    .example-text {
+        padding: 24px 52px;
+    }
+
+    .page-header h1 {
+        font-size: 2.1rem;
+    }
+
+    .glossary {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-text {
+        font-size: 1.35rem;
+    }
+}
+
+@media (width <= 575.98px) {
+    .section {
+        padding: 48px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.95rem;
+    }
+
+    .hero-buttons .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .cta-band {
+        padding: 48px 0;
+    }
+}
