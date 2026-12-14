@@ -1,11 +1,4 @@
-/* ==========================================================
-   Avuksi - verkkosivuston tyylit
-   Värit (Suomen lakikirjan värit):
-   tummanvihreä #1A3D2E, vihreä #1F4A37, kulta #B08A34,
-   tumma kulta (teksti) #80621C, vaalea tausta #F2F3EE
-   ========================================================== */
 
-/* ---------- Perusasetukset ---------- */
 body {
     font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
     font-size: 1.0625rem;
